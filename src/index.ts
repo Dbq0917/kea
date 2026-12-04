@@ -1,6 +1,7 @@
 export * from './types'
 export * from './utils'
 export * from './core'
+export * from './sync'
 
 import { resetContext } from './kea/context'
 
